@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Polymarket Forecast Lab
 
-## Getting Started
+A premium, production-ready Next.js 15 landing page for Polymarket Forecast Lab.
 
-First, run the development server:
+## 🚀 Quick Start
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+polymarket-forecast-lab/
+├── src/
+│   ├── app/
+│   │   ├── page.tsx          # Main landing page (all sections)
+│   │   ├── layout.tsx        # Root layout with metadata
+│   │   └── globals.css       # Global styles and theme
+│   └── components/
+│       ├── Metric.tsx        # Metric display component
+│       ├── FeatureCard.tsx   # Feature card component
+│       ├── FaqItem.tsx       # FAQ accordion item
+│       ├── StepCard.tsx      # Step-by-step card
+│       └── ComparisonCard.tsx # Comparison card component
+├── README.md                 # This file
+└── TODO.md                   # Customization checklist
+```
 
-## Learn More
+## 🎨 Main Content Location
 
-To learn more about Next.js, take a look at the following resources:
+**All landing page content is in:** `src/app/page.tsx`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This file contains:
+- Configuration (PODIA_CHECKOUT_URL at the top)
+- All sections: Hero, Metrics, Features, Pricing, FAQ, Footer
+- Component imports and structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## ⚙️ Configuration
 
-## Deploy on Vercel
+### Podia Checkout URL
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Location:** Top of `src/app/page.tsx`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```typescript
+const PODIA_CHECKOUT_URL = "https://your-podia-checkout-url.com";
+```
+
+**To update:**
+1. Open `src/app/page.tsx`
+2. Find the `PODIA_CHECKOUT_URL` constant at the top
+3. Replace with your actual Podia checkout URL
+4. All CTA buttons will automatically use this URL
+
+## 🎨 Design System
+
+- **Background:** `#0B0E11` (dark slate)
+- **Text Primary:** `slate-100`
+- **Text Secondary:** `slate-300` / `slate-400`
+- **Accent:** `emerald-400` / `emerald-300`
+- **Borders:** `slate-800`
+
+## 📦 Components
+
+All reusable components are in `src/components/`:
+
+- **Metric**: Displays a value and label (used in metrics strip)
+- **FeatureCard**: Card with title, description, optional icon
+- **FaqItem**: Accordion-style FAQ item with open/close state
+- **StepCard**: Numbered step card for "How it works" section
+- **ComparisonCard**: Comparison card with highlight option
+
+## 🛠️ Customization
+
+See `TODO.md` for a detailed checklist of customizable sections.
+
+Common customizations:
+- **Pricing:** Search for `$39` in `page.tsx`
+- **Metrics:** Update values in the Metrics Strip section
+- **Content:** All text content is in `page.tsx` - easy to find and edit
+- **Colors:** Update Tailwind classes or modify `globals.css`
+
+## 🚀 Build & Deploy
+
+```bash
+# Build for production
+npm run build
+
+# Start production server
+npm start
+```
+
+## 📝 Tech Stack
+
+- **Next.js 15** (App Router)
+- **TypeScript**
+- **Tailwind CSS**
+- **React 19**
+
+## ✅ Features
+
+- ✅ Fully responsive (mobile-first)
+- ✅ Dark theme with premium aesthetics
+- ✅ Smooth animations and transitions
+- ✅ Accessible components
+- ✅ SEO-optimized metadata
+- ✅ No external dependencies (besides Next.js & Tailwind)
+- ✅ Clean, maintainable code structure
+
+## 📄 License
+
+Private project - All rights reserved.
